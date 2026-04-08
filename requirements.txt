@@ -121,7 +121,7 @@ mdurl==0.1.2
 midi2audio==0.1.1
 mido==1.3.3
 mistune==3.2.0
-mlflow==3.10.1
+mlflow==3.11.0rc1
 mlflow-skinny==3.10.1
 mlflow-tracing==3.10.1
 mpmath==1.3.0
